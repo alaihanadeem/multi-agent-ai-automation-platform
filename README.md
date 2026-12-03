@@ -1,3 +1,4 @@
+<img width="1863" height="656" alt="Screenshot 2026-12-03 134932" src="https://github.com/user-attachments/assets/f908435a-e797-47da-b44d-63ad369c89c1" />
 <img width="1866" height="660" alt="Screenshot 2026-12-03 134648" src="https://github.com/user-attachments/assets/99c3ae23-bada-4da4-8ecd-bd7cb87ce369" />
 # Multi-Agent AI Business Automation Platform
 A robust, self-hosted multi-agent AI automation platform built with **n8n**, **Ollama**, and **LangChain**. This system orchestrates 12 specialized AI agents to handle end-to-end business operations—from intelligent lead capture and customer support to automated sales pipelines, appointment booking, marketing campaigns, and governance.
